@@ -1,5 +1,5 @@
 """
-Draw the development set for the response timing and arrears study.
+Draw the development set for the response timing study.
 Samples 30 residential cases from the analytic sample, excluding the 300 validation cases:
 10 per filing year, 7 with a tenant response and 3 without.
 Working directory should be the main folder of the rag-eviction-analysis repo.
@@ -32,9 +32,6 @@ CODING_COLUMNS = [
     ("response_signed_date", 17),
     ("response_filed_date", 17),
     ("response_filed_by", 18),
-    ("monthly_rent", 12),
-    ("rent_period", 11),
-    ("rent_source_doc", 30),
     ("codebook_question", 40),
     ("minutes_spent", 12),
     ("notes", 40)
@@ -42,8 +39,7 @@ CODING_COLUMNS = [
 DATE_COLUMNS = ["case_file_date", "response_deadline", "response_signed_date", "response_filed_date"]
 DROPDOWNS = {
     "response_present": ["yes", "no"],
-    "response_filed_by": ["tenant", "tenant_attorney", "landlord_side", "unclear"],
-    "rent_period": ["monthly", "weekly", "other", "not_stated"]
+    "response_filed_by": ["defendant", "defendant_attorney", "plaintiff", "unknown"]
 }
 HEADER_FILL = PatternFill("solid", fgColor="E7F1FB")
 
